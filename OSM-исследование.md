@@ -39,7 +39,7 @@ _Установка_
 
 `sudo python setup.py install`
 
-`# Запуск:`
+`# Для справки введите:`
 
 `osm4routing --help`
 
